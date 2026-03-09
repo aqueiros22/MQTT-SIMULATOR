@@ -1,0 +1,5 @@
+#This file lists the dependencies for the project. You can install them using pip:
+# python -m pip install -r requirements.txt
+paho-mqtt
+supabase 
+python-dotenv
